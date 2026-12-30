@@ -1,0 +1,23 @@
+{
+ "name": "Five box finals",
+ "short_name": "Five boxes",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#8d1a0f",
+ "theme_color": "#b62618",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
